@@ -77,7 +77,7 @@ Members:
 - *oTimeline* **timeline** (singleton oTimeline object)
 
 
-*oNode* **Class**:
+**oNode Class**:
 
 Base class, represents a node in the node view or a layer in the timeline.
 
@@ -104,7 +104,7 @@ Properties:
 - *String* **folder** 
 - *Double* **opacity**
 
-*oPegNode class:*
+**oPegNode class:**
 
 Type of oNode Object that contains transform information.
 
