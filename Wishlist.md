@@ -6,3 +6,4 @@
 * Reuse Import/Export Tools and metadata.
 * XML->Scene DOM conversion (read XML of XStage file in memory)
 * Backdrop class
+* Undo accumulation streamlined 
