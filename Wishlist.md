@@ -8,3 +8,4 @@
 * Backdrop class
 * Undo accumulation streamlined 
 * Reimplementing a cleaner sort nodeview algorithm
+* Network calls wrapper
